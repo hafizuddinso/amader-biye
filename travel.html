@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <meta name="theme-color" content="#fcfaf3"/>
+  <meta name="description" content="Amader Biye helps families in Bangladesh compare wedding plans and calculate the groom’s expenses in taka, in Bangla or English."/>
+  <title>আমাদের বিয়ে — Plan a wedding that feels right</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500;600;700&family=DM+Sans:wght@400;450;500;550;600;650;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet"/>
+  <style>
+    :root{--ink:#16283b;--muted:#7a7172;--wine:#193f60;--wine-d:#11304c;--cream:#fcfaf3;--surface:#fff;--line:#d6dad9;--champ:#cb7445;--green:#173952;--green-pale:#eaf1ec;--subtle:#f0f3f3;--shadow:0 28px 80px rgba(62,33,40,.075);--radius:18px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--cream);font:450 16px/1.6 'DM Sans',system-ui,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}body.bn{font-family:'Anek Bangla','DM Sans',sans-serif}button,input,select{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #c16c40;outline-offset:3px}::selection{background:#ffdbb9;color:#122331}.wrap{width:min(1150px,calc(100% - 48px));margin-inline:auto}.eyebrow{display:flex;align-items:center;gap:8px;color:var(--wine);font-weight:700;font-size:12px;letter-spacing:.13em;text-transform:uppercase}.eyebrow .line{width:24px;height:1px;background:var(--champ)}.small{font-size:13px;color:var(--muted)}.muted{color:var(--muted)}.serif{font-family:'DM Sans',system-ui,sans-serif;font-weight:600;letter-spacing:-.06em}.bn .serif{font-family:'Anek Bangla',sans-serif;font-weight:600;letter-spacing:-.03em}.top{position:sticky;top:0;z-index:100;background:rgba(252,250,243,.94);border-bottom:1px solid rgba(81,49,54,.09);backdrop-filter:blur(16px)}.top-row{height:80px;display:flex;align-items:center;gap:32px}.brand{display:grid;line-height:1;flex:none;color:var(--green)}.brand strong{font-family:'Anek Bangla',sans-serif;font-size:29px;font-weight:700;letter-spacing:-.04em}.brand small{font-size:12px;font-weight:750;color:var(--champ);letter-spacing:.16em;text-align:right;margin-top:-3px}.nav{display:flex;align-items:center;gap:29px;margin:auto}.nav a{font-size:13px;font-weight:650;color:#5a5355;transition:color .2s}.nav a:hover{color:var(--wine)}.right{display:flex;align-items:center;gap:15px}.lang{border:1px solid var(--line);background:#fff;border-radius:8px;padding:8px 11px;font-weight:750;font-size:12px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:15px;border-radius:9px;min-height:45px;padding:11px 20px;border:1px solid transparent;font-size:13px;font-weight:700;letter-spacing:-.005em;transition:transform .19s ease,background .19s ease,color .19s ease,box-shadow .19s ease}.btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(0) scale(.98)}.btn-wine{background:var(--wine);color:#fff}.btn-wine:hover{background:var(--wine-d);box-shadow:0 7px 17px rgba(25,63,96,.16)}.btn-light{background:transparent;border-color:#cfc4bf;color:var(--ink)}.btn-light:hover{border-color:var(--wine);color:var(--wine)}.hamb{display:none;border:0;background:transparent;padding:10px;font-size:23px}.hero{padding:94px 0 86px;position:relative;overflow:hidden}.hero:after{content:'';position:absolute;inset:auto -250px -320px auto;width:650px;height:650px;border:1px solid #ece1d9;border-radius:50%;pointer-events:none;z-index:-1}.hero-grid{display:grid;grid-template-columns:1fr .93fr;gap:73px;align-items:center}.hero h1{font-size:clamp(54px,5.6vw,86px);line-height:1.04;letter-spacing:-.034em;margin:19px 0 25px;max-width:660px}.hero h1 em{font-family:'Instrument Serif',Georgia,serif;font-weight:400;letter-spacing:-.025em;color:var(--wine)}.bn .hero h1 em{font-family:'Anek Bangla',sans-serif;font-weight:600;font-style:normal}.hero .lead{font-size:17px;line-height:1.8;color:#696163;max-width:490px;margin:0 0 29px}.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:25px}.hero-note{display:flex;align-items:center;gap:8px;color:#877e7d;font-size:12px}.hero-note span:first-child{width:6px;height:6px;flex:none;background:#56866d;border-radius:50%}.statline{display:flex;gap:27px;margin-top:55px;flex-wrap:wrap}.statline .stat{padding-right:26px;border-right:1px solid #e6ddd6}.stat:last-child{border:0}.stat b{display:block;font-size:19px;color:#45353b;letter-spacing:-.03em}.stat span{font-size:12px;color:#908486}.demo{border:1px solid #e5dad2;border-radius:19px;background:white;box-shadow:var(--shadow);overflow:hidden;transform:rotate(.4deg);position:relative}.demo:before{content:'';position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,var(--wine) 30%,var(--champ) 100%)}.demo-header{display:flex;align-items:center;justify-content:space-between;padding:20px 25px;border-bottom:1px solid var(--line)}.demo-header b{font-size:13px}.dotset{display:flex;gap:6px}.dotset i{width:7px;height:7px;border-radius:50%;background:#c9beb8}.dotset i:first-child{background:var(--wine)}.demo-body{padding:25px}.demo-top{display:flex;justify-content:space-between;align-items:flex-start;gap:15px}.tiny{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#918487;font-weight:700}.total{font-size:37px;font-weight:700;letter-spacing:-.06em;line-height:1.15;margin:7px 0 6px;font-variant-numeric:tabular-nums}.total .currency{font-weight:500;letter-spacing:-.07em;font-size:26px}.chip{display:inline-flex;align-items:center;gap:6px;font-size:11px;background:var(--green-pale);color:var(--green);padding:6px 9px;border-radius:6px;font-weight:700;white-space:nowrap}.bar{height:7px;background:#ebeff0;border-radius:20px;overflow:hidden;margin:22px 0 28px}.bar>span{display:block;background:var(--wine);height:100%;width:68%;border-radius:20px;transition:width .5s ease}.demo-list{display:grid;gap:0}.demo-item{display:flex;align-items:center;gap:12px;border-bottom:1px solid #e8eef2;padding:11px 0}.demo-item:last-child{border:0}.glyph{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;color:var(--wine);background:#ebf1f5;font-size:15px}.demo-item .title{flex:1;font-size:12px;font-weight:650}.demo-item .detail{display:block;font-size:10px;color:#958a8a;font-weight:500}.demo-item b{font-size:12px;font-variant-numeric:tabular-nums}.demo-foot{background:#faf7f4;padding:15px 25px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:11px;color:#74696d}.demo-foot strong{color:var(--wine)}.num{font-variant-numeric:tabular-nums}.section{padding:100px 0}.section.soft{background:#f5eee9}.section.white{background:#fff}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:37px}.sectionhead .subtitle{max-width:420px;color:var(--muted);font-size:14px}.section h2{font-size:clamp(40px,4.4vw,63px);letter-spacing:-.028em;line-height:1.15;margin:8px 0 0}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.step{padding:22px 5px 16px 0;border-top:1px solid #cfc2b8}.step-number{font-size:12px;color:var(--wine);font-weight:750}.step h3{margin:30px 0 8px;font-size:17px;letter-spacing:-.02em}.step p{margin:0;color:var(--muted);font-size:13px;line-height:1.8}.pricing{display:grid;grid-template-columns:repeat(5,minmax(210px,1fr));gap:11px}.price{border:1px solid var(--line);border-radius:13px;background:#fff;padding:22px;display:flex;flex-direction:column;min-height:285px;position:relative;transition:border-color .22s ease,transform .22s ease,box-shadow .22s ease}.price:hover{transform:translateY(-4px);border-color:#8ba6ba;box-shadow:0 14px 35px rgba(73,35,47,.07)}.price.recommended{border-color:var(--wine);box-shadow:inset 0 0 0 1px var(--wine)}.recommended .ribbon{display:inline-flex;align-items:center;border-radius:5px;background:var(--wine);color:white;padding:3px 8px;font-size:10px;font-weight:750;position:absolute;top:-12px;right:12px}.price h3{margin:4px 0 0;font-size:15px}.price .amount{font-size:31px;font-weight:700;letter-spacing:-.06em;margin:21px 0 7px}.price .amount span{font-size:20px}.price p{font-size:12px;color:var(--muted);line-height:1.7;flex:1;margin:0 0 20px}.price .btn{width:100%;font-size:12px;padding:9px 5px}.scrollwrap{overflow-x:auto;padding:14px 1px 24px;scrollbar-width:thin}.scrollwrap .pricing{min-width:1060px}.footnote{font-size:12px;color:#847879;margin-top:13px}.sectiontag{font-size:11px;font-weight:700;letter-spacing:.15em;color:var(--wine);text-transform:uppercase}.planner{border:1px solid #e6dad4;border-radius:18px;background:#fff;box-shadow:0 12px 50px #50313d0b;display:grid;grid-template-columns:.75fr 1.25fr;overflow:hidden}.planner-side{background:#eaf0f2;padding:34px}.planner-side h3{font-size:35px;line-height:1.17;margin:12px 0 14px}.planner-side p{font-size:13px;color:#786e70}.planner-side ul{list-style:none;padding:0;margin:35px 0 0;display:grid;gap:13px}.planner-side li{display:flex;gap:10px;align-items:start;font-size:12px;font-weight:600}.checkdot{display:grid;place-items:center;border-radius:50%;height:19px;width:19px;background:#dce7dc;color:#295b3b;font-size:12px}.planner-main{padding:35px}.formrow{display:grid;grid-template-columns:1fr 1fr;gap:18px}.field{display:grid;gap:7px;margin-bottom:21px}.field label{font-size:12px;font-weight:750}.field select,.field input{width:100%;border:1px solid #ded5d1;border-radius:9px;padding:12px 13px;background:#fff;color:var(--ink);font-size:14px;min-height:48px}.field input:focus,.field select:focus{border-color:var(--wine);outline:2px solid #b7d3e4}.choicegroup{display:flex;gap:7px;flex-wrap:wrap}.choice{background:#fff;color:#5e5557;border:1px solid #e4d9d4;border-radius:8px;padding:10px 13px;font-size:12px;font-weight:650;transition:all .2s}.choice:hover{border-color:#a7868c}.choice[aria-pressed=true]{background:var(--wine);color:#fff;border-color:var(--wine)}.estimate{border-top:1px solid var(--line);margin-top:5px;padding-top:23px;display:flex;align-items:end;justify-content:space-between;gap:10px}.estimate .amount{font-size:35px;line-height:1.1;letter-spacing:-.055em;font-weight:750;color:var(--wine);font-variant-numeric:tabular-nums}.details{font-size:12px;color:#8b7b7f;margin-top:11px}.details strong{color:#665b5e}.events{display:grid;grid-template-columns:1fr 1.15fr;gap:46px;align-items:start}.trad-btns{display:flex;gap:8px;flex-wrap:wrap;margin:23px 0}.eventbox{background:#fff;border-radius:14px;border:1px solid #e7ddd8;overflow:hidden}.eventhead{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:18px 22px}.stages{display:flex;gap:6px;flex-wrap:wrap;padding:16px 22px 0}.stages button{background:transparent;border:0;padding:8px 12px;border-bottom:2px solid transparent;font-weight:700;font-size:12px;color:#887b7e}.stages button[aria-pressed=true]{color:var(--wine);border-bottom-color:var(--wine)}.rituals{padding:8px 22px 20px;display:grid;gap:0;min-height:260px}.ritual{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:12px 0;border-bottom:1px solid #eee8e4;font-size:13px}.ritual:last-child{border:0}.ritual span:last-child{color:#9e8d92;font-size:11px}.soon{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.soon-card{border:1px solid #ded4cf;background:#fff;border-radius:13px;padding:25px;min-height:165px}.soon-card .symbol{font-size:22px;color:var(--wine)}.soon-card h3{font-size:17px;margin:14px 0 3px}.soon-card p{font-size:12px;color:var(--muted);margin:0}.soon-card span{display:inline-block;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--wine);margin-top:12px;font-weight:750}.faq{display:grid;grid-template-columns:1fr 1.3fr;gap:50px}.faq-list{border-top:1px solid var(--line)}.faq-list details{border-bottom:1px solid var(--line);padding:19px 0}.faq-list summary{cursor:pointer;list-style:none;font-weight:700;font-size:14px;display:flex;justify-content:space-between;gap:12px}.faq-list summary::after{content:'+';font-size:20px;font-weight:400;color:var(--wine)}.faq-list details[open] summary::after{content:'−'}.faq-list p{font-size:13px;color:var(--muted);margin:9px 0 0;line-height:1.8}.footer{padding:50px 0 30px;background:#11293e;color:#f7efed}.footergrid{display:flex;align-items:start;justify-content:space-between;gap:25px}.footer .brand{color:#f3e7df}.footer .muted{color:#bbb0af}.footer p{font-size:13px;max-width:320px}.footlinks{display:flex;gap:22px;flex-wrap:wrap;font-size:13px;color:#e3d1d1}.end{border-top:1px solid #62545a;margin-top:40px;padding-top:22px;font-size:12px;display:flex;justify-content:space-between;color:#baaeae}.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.15,.55,.3,1)}.reveal.visible{opacity:1;transform:none}.hero .reveal:nth-child(2){transition-delay:.09s}.hero .reveal:nth-child(3){transition-delay:.17s}.animate-price{animation:appear .38s ease}@keyframes appear{0%{opacity:.3;transform:translateY(5px)}100%{opacity:1;transform:none}}.nowrap{white-space:nowrap}
+    @media(max-width:1050px){.top-row{gap:20px}.nav{gap:17px}.hero-grid{gap:30px}.pricing{min-width:1060px}.hero h1{font-size:clamp(50px,5.9vw,67px)}}
+    @media(max-width:800px){.top-row{height:69px}.hamb{display:block;margin-left:auto}.nav{display:none;position:absolute;top:69px;left:0;right:0;background:var(--cream);padding:18px 24px 24px;border-bottom:1px solid var(--line);box-shadow:0 15px 25px #32192012;gap:12px}.nav.open{display:grid}.nav a{font-size:15px;padding:8px 0}.top-row .right{margin-left:auto}.top-row .right>.btn{display:none}.hero{padding:65px 0}.hero-grid{grid-template-columns:1fr;gap:42px}.hero h1{max-width:650px}.statline{margin-top:35px}.steps{grid-template-columns:repeat(2,1fr)}.section{padding:72px 0}.planner{grid-template-columns:1fr}.planner-side ul{grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0 0}.planner-side{padding:28px}.planner-main{padding:27px}.events,.faq{grid-template-columns:1fr;gap:25px}.soon{grid-template-columns:repeat(3,1fr)}.sectionhead{display:block}.sectionhead .subtitle{margin-top:14px}}
+    @media(max-width:530px){.wrap{width:min(100% - 30px,1150px)}.top-row .right{margin-left:auto}.top-row .right .lang{font-size:11px;padding:6px 8px}.brand strong{font-size:25px}.hamb{margin-left:0}.hero{padding:52px 0 62px}.hero h1{font-size:49px}.hero .lead{font-size:15px}.hero-actions{display:grid}.hero-actions .btn{width:100%}.statline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.statline .stat{padding-right:7px}.stat b{font-size:16px}.demo-body{padding:19px}.demo-header{padding:16px 19px}.total{font-size:31px}.demo-foot{padding:13px 19px}.section{padding:58px 0}.section h2{font-size:39px}.steps{grid-template-columns:1fr 1fr;gap:18px}.step h3{margin-top:16px;font-size:15px}.step p{font-size:12px}.scrollwrap .pricing{min-width:960px}.price{min-height:260px}.formrow{grid-template-columns:1fr;gap:0}.planner-side ul{grid-template-columns:1fr}.planner-side h3{font-size:30px}.estimate{align-items:start}.estimate .amount{font-size:29px}.soon{grid-template-columns:1fr}.soon-card{min-height:120px}.footergrid{display:grid}.end{display:grid;gap:7px}.footlinks{gap:15px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+  :root{--muted:#6d6063}
+body{font-family:'DM Sans','Anek Bangla',Arial,sans-serif}
+html:lang(bn) body,.brand strong,.bn .serif{font-family:'Anek Bangla','Noto Sans Bengali',sans-serif;letter-spacing:normal}
+.bn .serif,.bn h1.serif{line-height:1.28;letter-spacing:0;font-weight:600}
+.bn h1.serif{font-size:clamp(39px,4.6vw,66px)}
+.bn .tiny,.bn .sectiontag,.bn .eyebrow{letter-spacing:0;font-size:15px}
+.bn :is(button,a,summary,label,.small,.footnote,.step p,.step h3,.demo-item .title,.planner-side li){font-size:16px}
+.brand strong{white-space:nowrap;word-spacing:2px}.brand small{margin-top:4px;color:#987041}.brand{width:max-content}
+.hero{padding:68px 0}.hero h1{font-size:clamp(48px,5.4vw,78px);line-height:1.06}.demo{transform:none}
+.demo-item{padding:12px 0}.demo-item .title,.demo-item b,.step p,.small,.footnote,.planner-side li,.field label,.choice,.price p,.tiny{font-size:14px}
+.demo-item i{width:7px;height:7px;border-radius:50%}.demo-foot{font-size:13px}.demo-header button{background:transparent;border:0;color:var(--wine);padding:6px;min-width:28px}.dotset{align-items:center;gap:0}.dotset button[aria-pressed=true]{color:var(--wine)}.dotset button{color:#c7bbb4}.bar{display:flex;gap:3px;margin:18px 0 8px;height:9px}
+.section{padding:68px 0}.section h2{font-size:clamp(35px,4vw,54px);max-width:800px}.sectionhead{margin-bottom:26px}
+.pricing,.scrollwrap .pricing{min-width:0;grid-template-columns:repeat(auto-fit,minmax(min(204px,100%),1fr));gap:16px}
+.price{padding:18px;min-width:0}.price h3{font-size:19px}.price .amount{font-size:25px;letter-spacing:-.03em}.price p{margin:8px 0;flex:auto}.price .btn{margin-top:auto}.price details{margin-bottom:14px}.price[open]{height:auto}
+summary{cursor:pointer;color:var(--wine);font-weight:600;padding:12px 0;font-size:14px}details{border-bottom:1px solid var(--line)}details[open]>div,.demo-body{animation:appear .32s ease}
+.planner{overflow:visible;grid-template-columns:35% minmax(0,1fr);align-items:start}.planner-side{position:sticky;top:86px;border-radius:17px;padding:24px}.planner-main{min-width:0;padding:28px}
+.planner-side ul{margin:14px 0}.checkdot{flex:none}.planner-side h3{font-size:30px}.planner-side .amount{font-size:32px;color:var(--wine);font-weight:bold}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:7px 0;font-size:14px;overflow-wrap:anywhere}.row b{white-space:nowrap;font-variant-numeric:tabular-nums}.row label{flex:1}
+input,select,textarea{min-width:0;width:100%;border:1px solid #cdd5dc;padding:10px;border-radius:8px;background:white;color:var(--ink);font:inherit}input[type=checkbox]{width:18px;height:18px;accent-color:var(--wine);flex:none}.row input[type=number]{width:110px;text-align:right}.row input:disabled{opacity:.55;background:#eee}.field{margin-bottom:12px}.field :is(select,input){font-size:16px}
+.stack{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0}.planner-main h3{margin:20px 0 10px}.note{font-size:13px;color:#594b45;background:#faf5eb;padding:12px;border-left:3px solid var(--champ);margin:10px 0}
+#eventList{padding:10px 22px 24px}.pic{aspect-ratio:1.85;background-size:300% auto;border-radius:10px;margin:10px 0;background-repeat:no-repeat}.eventbox summary small{display:block;color:var(--muted);font-weight:400;margin-left:17px}.eventbox p{font-size:15px}.eventbox details>div{padding-bottom:18px}
+#travel .soon-card{min-width:0;padding:17px}.soon-card p{font-size:14px}.soon-card span{font-size:13px}.soon-card h3{margin-top:0}
+dialog{border:none;border-radius:18px;max-width:min(440px,92vw);padding:28px;color:var(--ink)}dialog::backdrop{background:#251d23aa}
+@media(max-width:980px){.top-row .right>.btn{display:none}.nav{gap:12px}.planner{grid-template-columns:1fr}.planner-side{position:static}.planner-side ul{grid-template-columns:1fr}.planner-main{padding:17px}.hero-grid{gap:28px}.section{padding:45px 0}.formrow{grid-template-columns:1fr;gap:3px}.events>*{min-width:0}}
+@media(max-width:700px){.soon{grid-template-columns:1fr}.sectionhead{margin-bottom:20px}.hero{padding:42px 0}.demo-foot{flex-wrap:wrap}.hero-grid{grid-template-columns:minmax(0,1fr)}.row{font-size:14px}.planner-side{padding:18px}.row input[type=number]{width:94px}.top-row{gap:12px}.hamb{margin-left:0}.top-row .right{margin-left:auto}.hero h1{font-size:46px}.section h2{font-size:35px}}
+#report{display:none}@media print{body>*:not(#report){display:none!important}#report{display:block}body{background:white}.row{break-inside:avoid}h3{break-after:avoid}}
+@media(max-width:1050px){.hamb{display:block}.nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--cream);padding:18px 24px;box-shadow:var(--shadow)}.nav.open{display:grid}.top-row .right{margin-left:auto}}
+@media(max-width:560px){.hero-actions .btn{white-space:normal}.demo-header{gap:4px;padding:12px}.demo-header b{font-size:13px}.dotset{flex:none}.planner-main{padding:14px}.planner-side{padding:15px}.row{flex-wrap:wrap}.row input:not([type=checkbox]){flex:1;min-width:80px}.row input[type=number]{flex:0 0 90px}.stack .btn{white-space:normal}.steps{grid-template-columns:1fr}.brand strong{font-size:23px}.hero h1 em{max-width:100%}.price{min-height:0!important}}
+[hidden]{display:none!important}html{scroll-behavior:auto}body{--paper:#fff;--soft:#eaf0f2;--tip:#faf5eb;--muted:#51606c}
+body.dark{color-scheme:dark;--ink:#f4f1e8;--muted:#bdcad5;--cream:#0d1926;--soft:#1d3143;--line:#344b60;--paper:#142536;--wine:#a9d2f6;--green:#9fdbbc;--tip:#34291f}
+body,.section,.price,.top,.demo,.planner-side{transition:background-color .2s,color .2s}
+body .top,body .nav.open,body .demo-foot{background:var(--cream)}
+body :is(.price,.section.white,.demo,.eventbox,.planner,.soon-card,.lang,.choice,dialog,input,select,textarea,.field select,.field input){background:var(--paper);color:var(--ink);border-color:var(--line)}
+body :is(.planner-side,.section.soft,.row input:disabled){background:var(--soft)}
+body :is(.note,.small,.subtitle,.demo-foot,.lead,.hero .lead,.nav a,.planner-side p,.price p,.tiny,.footnote,.step p,.soon-card p,.stages button){color:var(--muted)}
+body .note{background:var(--tip)}body .nav a[aria-current=page],body .nav a:hover,body .stages button[aria-pressed=true]{color:var(--wine)}
+body :is(.btn-wine,.choice[aria-pressed=true]){background:#26557b;color:white;border-color:#4878a0}
+body :is(.btn-light,.demo,.eventhead,.step,.demo-item,.planner,.demo-header,.eventbox,details){border-color:var(--line)}
+body .price.recommended{border-color:var(--wine)}
+body .hero:after{display:none}body .lang{min-height:42px;min-width:42px}#mode{font-size:21px;padding:2px 8px}
+body .brand strong{letter-spacing:0;font-size:26px}body .nav{gap:18px}body .top-row{gap:14px}
+body .pricing,body .soon{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
+body .price{min-height:345px;padding:23px}body .price .row{font-size:14px}body .price p{line-height:1.9}
+body .planner-side{top:92px;max-height:calc(100vh - 106px);overflow:auto}
+main>section:not([hidden]){animation:appear .32s ease-out}
+body .section{padding:48px 0}body .hero{padding:68px 0}
+#eventList details{scroll-margin-top:94px}#eventList details[open]{padding-bottom:26px}
+#eventList details[open]>div{animation:down .32s ease-out}
+@keyframes down{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
+body .row{overflow-wrap:anywhere}body .row>span{min-width:0}body .field{font-size:14px}
+body .btn,body .choice{white-space:normal;min-height:43px}body .checkdot{color:#1f5636}
+body .stages{padding:8px 0;gap:0}body .stages button{padding:10px 7px}
+body .footer{background:#10283e}.brand small{color:#b78a5b}
+@media(max-width:1130px){body .hamb{display:block;color:var(--ink);margin-left:0}body .right{margin-left:auto}.nav{display:none}.nav.open{display:grid;position:absolute;inset:100% 0 auto;padding:15px 25px;box-shadow:var(--shadow)}.right>.btn{display:none}}
+@media(max-width:980px){body .pricing,body .soon{grid-template-columns:repeat(2,minmax(0,1fr))}body .planner-side{max-height:none;position:static}body .planner-side ul{display:none}body .planner-side .serif{margin:0 0 8px}body .planner-side .row{padding:2px 0}body .hero{padding:38px 0}.events{grid-template-columns:1fr}}
+@media(max-width:660px){body .pricing,body .soon{grid-template-columns:minmax(0,1fr)}body .price{min-height:0}body .wrap{width:calc(100% - 28px)}body .top-row,body .right{gap:6px}body .brand strong{font-size:21px}body .hamb{padding:5px}body .lang{padding:5px 7px;font-size:13px}body .section{padding:30px 0}.planner-main,.planner-side,.eventbox,.events>div,.hero-grid>div{min-width:0}#eventList{padding:8px 14px}#eventList details[open]{min-height:calc(100svh - 94px)}body .demo-foot{gap:5px}.demo-body{padding:16px}.sectionhead h2{overflow-wrap:anywhere}body .row{flex-wrap:wrap}body .row label{min-width:85px}body .demo-item{gap:7px}.demo-item b{white-space:nowrap}body .hero h1{font-size:clamp(36px,10.5vw,51px)}.formrow{grid-template-columns:minmax(0,1fr)}}
+@media print{body.dark,body{color-scheme:light;--ink:black;--wine:#193f60;color:black;background:white}}
+.step a{display:block}.step h3:after{content:' ↗';color:var(--wine)}.step a:hover h3{color:var(--wine)}
+body .estimate{flex-wrap:wrap}body .planner-side .amount{overflow-wrap:anywhere}body .planner-side{scrollbar-width:thin}
+body.dark .footer{color:#f5e8ec}body.dark .demo-header button{color:#b4cee3}
+body.dark .dotset button[aria-pressed=true]{color:white}
+body.dark .choice[aria-pressed=true]{border-color:#b3d1ea}
+@media(min-width:981px){body .planner-side{max-height:calc(100vh - 116px)}}
+@media(max-width:600px){body .row input[type=number]{flex-basis:102px}.planner-side .field{margin-bottom:6px}.planner-side .serif{font-size:23px}body .section h2{font-size:32px}}
+:root{--top:80px;--panel:calc(100vh - var(--top))}
+@supports(height:100dvh){:root{--panel:calc(100dvh - var(--top))}}
+html{scroll-padding-top:var(--top)}
+body main>section:not([hidden]){animation:none;min-height:var(--panel);display:flex;flex-direction:column;justify-content:center;position:relative;box-sizing:border-box}
+body main>section>.wrap{margin-block:0}body .step a{display:block}
+body main>#home,body main>#process{padding:42px 0 74px}
+.down{border:1px solid var(--line);border-radius:50%;width:43px;height:43px;background:var(--paper);color:var(--wine);font-size:21px;position:absolute;bottom:15px;left:calc(50% - 22px);transition:transform .23s,background .23s}
+body main>#planner{display:block;padding:0;background:var(--cream)}
+#planner .planner{overflow:visible;align-items:start;grid-template-columns:34% minmax(0,1fr);background:var(--paper);border:none;box-shadow:none}
+#planner .planner-main{padding:0}
+#planner .planner-side{position:sticky;top:var(--top);max-height:var(--panel);min-height:var(--panel);padding:clamp(16px,2.4vw,36px);border-radius:0;display:flex;flex-direction:column;justify-content:center}
+#planner .planner-side ul{display:grid}
+.screen{border-bottom:1px solid var(--line);min-height:var(--panel);padding:32px clamp(16px,3vw,48px);display:flex;flex-direction:column;justify-content:center}
+#planner .screen h2{font-size:clamp(26px,3vw,38px);margin:6px 0 20px}
+.screen .formrow{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.screen .field{margin-bottom:6px}.screen h3{margin:8px 0}.screen p{margin-block:9px}
+.screen .stack{margin:8px 0 16px}
+.screen .note{font-size:14px}.screen .row{padding-block:6px}
+.screen>hr{display:none}
+.forward,.rights{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.forward{margin-top:22px}
+#compact{display:none}
+body .footer{padding:28px 0}.footer .rights a{color:#f8eae7;font-size:14px}.footer .wrap p{max-width:none;color:#c3ced6}
+.rights a,#nav a,.step a,.lang,summary{transition:color .2s,transform .2s,background-color .2s}
+@media(hover:hover){
+.rights a:hover{color:#f2c487;text-decoration:underline;text-underline-offset:5px}
+.down:hover{transform:translateY(4px);background:var(--soft)}
+body #nav a:hover,.step a:hover{transform:translateY(-2px);color:var(--wine)}
+body .lang:hover{background:var(--soft);border-color:var(--wine)}
+summary:hover{color:var(--green)}
+}
+@media(max-height:790px) and (min-width:801px){
+#planner .screen{padding-block:16px}
+#planner .screen h2{margin:0 0 8px;font-size:28px}
+#planner .planner-side ul{display:none}
+.screen .note,.screen .small{font-size:13px}.screen .stack,.forward{margin:6px 0}.screen .field input{min-height:39px;padding:8px}
+body main>#home{padding:20px 0 65px}
+body .hero h1{font-size:clamp(44px,5vw,68px)}
+}
+@media(max-width:800px){
+#planner .planner{display:block}
+#planner .planner-side{position:static;min-height:0;max-height:none;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;padding:12px 14px;align-items:center;overflow:visible}
+#planner .planner-side :is(h3,ul,.sectiontag,#balance){display:none}
+#planner .planner-side label{margin:0;gap:2px;font-size:12px}
+#planner .planner-side select{padding:6px;font-size:14px;min-height:40px}
+#planner .planner-side .btn{font-size:13px;padding:6px;margin-top:18px}
+#compact{position:sticky;top:var(--top);z-index:6;display:flex;justify-content:space-between;align-items:center;gap:6px;padding:10px 12px;min-height:46px;color:white;background:#193f60;font-size:13px;cursor:pointer}
+.screen{min-height:calc(var(--panel) - 46px);padding:16px}
+#part0{min-height:calc(var(--panel) - 138px)}
+#planner .screen h2{font-size:25px;margin:2px 0 10px}
+.screen .small,.screen .note,.screen .field,.screen label.row{font-size:13px;line-height:1.45}
+.screen .field input,.screen .field select{padding:7px;min-height:40px}
+.screen .stack,.forward{margin:6px 0}
+#part0 .formrow:last-of-type{grid-template-columns:1fr}
+#part0 .formrow:last-of-type:has(#in-m){gap:5px}
+#part0 .formrow{gap:9px}
+.screen .note{padding:8px}
+body .screen .choice{padding:6px 9px;font-size:14px}
+body .screen .btn{font-size:14px;padding:9px 10px}
+body .screen .sectiontag{font-size:12px}
+#part1 .formrow{grid-template-columns:1fr}
+body .hero-grid{min-width:0}
+}
+@media(max-width:430px){.screen{padding:12px}.screen .formrow{gap:7px}.screen .field{gap:3px}.screen .note{font-size:12px}.forward{gap:6px}#compact{flex-wrap:wrap}}
+@media(max-width:800px){
+#planner .planner-side h3,#planner .planner-side ul,#planner .planner-side .sectiontag,#planner .planner-side #balance{display:none}
+#planner .planner-side{grid-template-rows:auto;min-height:0;height:auto}
+#part0 .note,#part0 #reg+div{font-size:12px}
+#part0 .field input{width:100%}
+#part0 label.row{flex-wrap:nowrap}
+}
+.screen details.help summary{font-size:14px;padding:7px 0}
+#part0 .help{margin-bottom:6px}
+</style>
+<link rel="stylesheet" href="mobile.css?v=2"></head>
+<body data-page="travel">
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="brand" href="#home" aria-label="Amader Biye home"><strong>আমাদের বিয়ে</strong><small>.com</small></a>
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <a href="#home" data-i18n="navHow">How it works</a>
+        <a href="#plans" data-i18n="navPlans">Budget plans</a>
+        <a href="#planner" data-i18n="navCalculator">Calculator</a>
+        <a href="#rituals" data-i18n="navWedding">Wedding traditions</a>
+        <a href="#explore" id="venues">Venues</a><a href="#travel" data-i18n="navExplore">Explore</a>
+      </nav>
+      <div class="right">
+        <button class="lang" id="mode" aria-label="Theme"></button><button class="lang" id="langBtn" aria-label="Switch website language">বাংলা</button>
+        <a href="#planner" class="btn btn-wine" data-i18n="start">Start planning <span aria-hidden="true">↗</span></a>
+      </div>
+      <button class="hamb" id="hamb" aria-expanded="false" aria-controls="nav" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+  <main></main><div id="report"></div><dialog><h2></h2><p></p><button class="btn btn-wine" onclick="this.parentNode.close()">OK</button></dialog>
+<script>
+const dict={
+        en:{navHow:'How it works',navPlans:'Budget plans',navCalculator:'Calculator',navWedding:'Wedding traditions',navExplore:'Explore',start:'Start planning ↗',heroBadge:'WEDDING PLANNING, MADE SIMPLE',heroTitle:'A more beautiful wedding starts with <em>a clearer plan.</em>',heroLead:'Know what your wedding could cost, choose what matters, and keep every taka under control. Made for celebrations in Bangladesh.',heroCta:'Build your budget',heroCta2:'Explore the plans',heroNote:'Free to explore · No account required',stat1:'Planning options',stat2:'Wedding traditions',stat3:'Editable estimates',demoTitle:'Wedding budget · Preview',estimateLabel:'ESTIMATED EVENT COST',sample:'Example: 40 guests, one ceremony',demoChip:'Itemized',venue:'Venue',venueDetail:'Simple venue estimate',catering:'Food & catering',caterDetail:'40 guests × ৳600',photo:'Photography',photoDetail:'Starting reference estimate',car:'Car + flowers',carDetail:'Sample transport allocation',other:'Other arrangements',otherDetail:'Video, gifts and misc. sample',mockupDisclaimer:'Sample figures · Not a vendor quotation',mockupSave:'Customize every line →',processTag:'THE PROCESS',processTitle:'The details, made easier.',processSub:'A few simple steps from your first idea to a budget you actually understand.',step1:'Choose your tradition',step1d:'Muslim, Hindu or Christian wedding—with relevant ceremonies and options.',step2:'Pick your celebrations',step2d:"Add the events you want, skip the ones you don't.",step3:'Shape your budget',step3d:'Adjust guests, food, venues and services. See totals instantly.',step4:'Save your plan',step4d:'Export a personal PDF when the full planner is launched.',planTag:'START SOMEWHERE',planTitle:'A plan for every beginning.',planSub:'Select a starting target. These aren’t fixed packages: you can change every amount.',p1:'Minimal',p1d:'For a simple, intimate ceremony with just the essentials.',p2:'Essential',p2d:'For a small gathering with friends and family.',p3:'Classic',p3d:'For a thoughtful celebration with more room to choose.',p4:'Celebration',p4d:'For a larger wedding with extra events and services.',p5:'Custom',p5d:'Start from scratch and make the plan yours.',popular:'POPULAR START',budget:'budget',choose:'Choose plan',buildCustom:'Build custom',planNote:'Budget targets are examples, not provider packages. Mahr, registration, travel and gifts may be additional.',calcTag:'LIVE DEMO',calcTitle:"Let’s calculate together.",calcDesc:'A small preview of the future planner. Change the details and see the estimate update.',plannerSideTag:'YOUR WEDDING, YOUR RULES',plannerSideTitle:'Make room for what matters.',plannerSideDesc:'Every couple is different. Your wedding plan should be too.',benefit1:'No mandatory celebrations',benefit2:'All amounts in Bangladeshi taka',benefit3:'Separate Mahr where applicable',religion:'Wedding tradition',muslim:'Muslim',hindu:'Hindu',christian:'Christian',guests:'Number of guests',venueType:'Venue type',vhome:'Home (৳0 venue rent)',vcenter:'Convention center (৳20,000)',vrest:'Restaurant base (৳5,000)*',vdest:'Destination example (৳60,000)',foodPer:'Food per guest (৳)',mahrLabel:'Mahr (Muslim wedding only, ৳)',extras:'Optional services',photography:'Photography ৳2,000',cinema:'Video ৳5,000',vehicle:'Car + flowers ৳8,000',kazi:'Kazi service ৳10,000',calcTotal:'ESTIMATED EVENT & SERVICES',compare:'Compare plans',demoAlert:'Demonstration estimates only. Restaurant base is not a per-person quotation; local pricing and registration rules must be verified before booking.',eventTag:'THREE TRADITIONS, ONE PLACE',eventTitle:'Every ceremony has a story.',eventDesc:'Explore the moments that matter to your family. Choose a tradition, browse the events, then include only what feels right.',eventNote:'Names and customs differ by family, region and denomination. Every listed ceremony is optional in the planner.',browseRitual:'Browse wedding events',pre:'Pre-wedding',main:'Wedding day',post:'Post-wedding',soonTag:'MORE TO COME',soonTitle:'A little more help, on the way.',soonSub:'The budgeting tools come first. These services will arrive as the platform grows.',shop:'Where to shop',shopd:'Curated stores for outfits, jewelry and wedding essentials.',planners:'Wedding planners',plannersd:'Explore experienced organizers and planning support.',dest:'Destination weddings',destd:'Discover locations and compare realistic costs.',upcoming:'Coming soon',faqTitle:'Questions, answered.',faqDesc:'No surprises. Just a more thoughtful way to prepare.',q1:'Is the wedding budget calculator free?',a1:'Yes. You can explore sample costs and plans in this preview without signing up.',q2:'Are the package prices fixed?',a2:'No. They are starting targets. Venue, food, guests, Mahr and services can change the total.',q3:'Does it support Hindu and Christian weddings?',a3:'Yes. The platform is Bangladesh-focused and includes flexible ritual lists for all three traditions.',q4:'Can I download a personalized PDF?',a4:'Personalized PDF reports and email delivery are planned for the full version, not yet active in this design preview.',footTag:'Thoughtful wedding planning, made for Bangladesh.',preview:'Design preview · Not a booking service.',footLast:'Plan beautifully. Spend mindfully.',mahrNote:'Mahr is separate (৳{m}). Registration not calculated in this preview.',withoutMahr:'No Mahr included for this tradition.',withinBudget:'Target budget: ৳{n}',customSelected:'Custom budget mode selected'},
+        bn:{navHow:'যেভাবে কাজ করে',navPlans:'বাজেট পরিকল্পনা',navCalculator:'খরচের হিসাব',navWedding:'বিয়ের অনুষ্ঠান',navExplore:'আরও জানুন',start:'পরিকল্পনা শুরু করুন ↗',heroBadge:'সহজ ও সুন্দর বিয়ের পরিকল্পনা',heroTitle:'সুন্দর বিয়ের শুরু <em>সঠিক পরিকল্পনায়।</em>',heroLead:'বিয়েতে কত খরচ হতে পারে, কোথায় খরচ করবেন এবং কীভাবে বাজেট ঠিক রাখবেন—সবকিছু সহজে হিসাব করুন। বাংলাদেশিদের জন্য তৈরি।',heroCta:'বাজেট তৈরি করুন',heroCta2:'প্ল্যান দেখে নিন',heroNote:'বিনামূল্যে দেখুন · অ্যাকাউন্ট প্রয়োজন নেই',stat1:'বাজেটের ধরন',stat2:'বিয়ের ঐতিহ্য',stat3:'পরিবর্তনযোগ্য হিসাব',demoTitle:'বিয়ের বাজেট · নমুনা',estimateLabel:'অনুষ্ঠানের আনুমানিক খরচ',sample:'নমুনা: ৪০ জন অতিথি, একটি অনুষ্ঠান',demoChip:'বিস্তারিত হিসাব',venue:'অনুষ্ঠানস্থল',venueDetail:'ভেন্যুর নমুনা খরচ',catering:'খাবার ও আপ্যায়ন',caterDetail:'৪০ জন × ৳৬০০',photo:'ফটোগ্রাফি',photoDetail:'প্রাথমিক আনুমানিক খরচ',car:'গাড়ি ও সাজসজ্জা',carDetail:'পরিবহনের নমুনা বাজেট',other:'অন্যান্য আয়োজন',otherDetail:'ভিডিও ও আনুষঙ্গিক খরচ',mockupDisclaimer:'নমুনা হিসাব · সরবরাহকারীর কোটেশন নয়',mockupSave:'প্রতিটি খরচ বদলানো যাবে →',processTag:'যেভাবে কাজ করে',processTitle:'পরিকল্পনা এখন আরও সহজ।',processSub:'কয়েকটি সহজ ধাপে নিজের পছন্দমতো বিয়ের বাজেট তৈরি করুন।',step1:'বিয়ের ধরন বাছুন',step1d:'মুসলিম, হিন্দু বা খ্রিষ্টান বিয়ের প্রাসঙ্গিক আয়োজন।',step2:'অনুষ্ঠান নির্বাচন করুন',step2d:'পছন্দের অনুষ্ঠান রাখুন, বাকিগুলো বাদ দিন।',step3:'বাজেট ঠিক করুন',step3d:'অতিথি, খাবার, ভেন্যু ও অন্যান্য খরচ হিসাব করুন।',step4:'পরিকল্পনা সংরক্ষণ',step4d:'পূর্ণ সংস্করণে ব্যক্তিগত PDF ডাউনলোড করতে পারবেন।',planTag:'আপনার বাজেট',planTitle:'সবার জন্য রয়েছে পরিকল্পনা।',planSub:'একটি বাজেট দিয়ে শুরু করুন, প্রয়োজনমতো প্রতিটি খরচ বদলে নিন।',p1:'স্বল্প বাজেট',p1d:'পরিবারের কাছের মানুষ নিয়ে সহজ আয়োজন।',p2:'সাশ্রয়ী',p2d:'ছোট পরিসরে পারিবারিক বিয়ে।',p3:'পরিকল্পিত',p3d:'একটু বড় পরিসরে সাজানো আয়োজন।',p4:'উৎসব',p4d:'বেশি অতিথি ও একাধিক আয়োজন।',p5:'নিজের মতো',p5d:'নিজের সামর্থ্য অনুযায়ী পুরো পরিকল্পনা।',popular:'জনপ্রিয়',budget:'বাজেট',choose:'এই প্ল্যান বাছুন',buildCustom:'নিজের মতো করুন',planNote:'এগুলো পরিকল্পনার নমুনা বাজেট, কোনো নির্দিষ্ট প্যাকেজ নয়। দেনমোহর, যাতায়াত ও অন্যান্য খরচ আলাদা হতে পারে।',calcTag:'পরীক্ষামূলক ক্যালকুলেটর',calcTitle:'চলুন, একসঙ্গে হিসাব করি।',calcDesc:'অতিথি, আয়োজন ও খরচ বদলে সঙ্গে সঙ্গে মোট বাজেট দেখুন।',plannerSideTag:'আপনার বিয়ে, আপনার সিদ্ধান্ত',plannerSideTitle:'যেটুকু প্রয়োজন, শুধু সেটুকুই।',plannerSideDesc:'সবার বিয়ের আয়োজন এক রকম নয়। তাই আপনার পরিকল্পনাও হবে আপনার মতো।',benefit1:'কোনো অনুষ্ঠান বাধ্যতামূলক নয়',benefit2:'বাংলাদেশি টাকায় সব হিসাব',benefit3:'প্রযোজ্য ক্ষেত্রে দেনমোহর আলাদা',religion:'বিয়ের ধরন',muslim:'মুসলিম',hindu:'হিন্দু',christian:'খ্রিষ্টান',guests:'অতিথির সংখ্যা',venueType:'অনুষ্ঠানস্থল',vhome:'বাড়িতে (ভাড়া ৳০)',vcenter:'কনভেনশন সেন্টার (৳২০,০০০)',vrest:'রেস্টুরেন্টের বেস খরচ (৳৫,০০০)*',vdest:'ডেস্টিনেশনের নমুনা (৳৬০,০০০)',foodPer:'প্রতি অতিথির খাবার (৳)',mahrLabel:'দেনমোহর (শুধু মুসলিম বিয়ে, ৳)',extras:'ঐচ্ছিক সেবা',photography:'ফটোগ্রাফি ৳২,০০০',cinema:'ভিডিও ৳৫,০০০',vehicle:'গাড়ি ও ফুল ৳৮,০০০',kazi:'কাজির সেবা ৳১০,০০০',calcTotal:'আনুমানিক অনুষ্ঠান ও সেবার খরচ',compare:'প্ল্যান তুলনা',demoAlert:'এগুলো নমুনা হিসাব। বুকিংয়ের আগে স্থানীয় বাজারদর ও নিবন্ধনের নিয়ম যাচাই করুন। রেস্টুরেন্টের ভিত্তিমূল্য জনপ্রতি মূল্য নয়।',eventTag:'তিন ঐতিহ্য, একই জায়গায়',eventTitle:'প্রতিটি আচারেই আছে গল্প।',eventDesc:'নিজের পরিবারের ঐতিহ্য অনুযায়ী বিয়ের অনুষ্ঠানগুলো দেখে নিন। প্রয়োজনমতো নির্বাচন করুন।',eventNote:'পরিবার, অঞ্চল ও সম্প্রদায়ভেদে আচার আলাদা হতে পারে। সবগুলো ঐচ্ছিক।',browseRitual:'বিয়ের অনুষ্ঠান দেখুন',pre:'বিয়ের আগে',main:'বিয়ের দিন',post:'বিয়ের পরে',soonTag:'শিগগিরই আসছে',soonTitle:'আরও কিছু আয়োজন, আসছে।',soonSub:'আগে বাজেট পরিকল্পনা, পরে যুক্ত হবে আরও সেবা।',shop:'কোথায় কিনবেন',shopd:'পোশাক, গয়না, উপহার ও বিয়ের প্রয়োজনীয় দোকান।',planners:'ওয়েডিং প্ল্যানার',plannersd:'অনুষ্ঠান আয়োজক ও পরিকল্পনাকারীদের সেবা।',dest:'ডেস্টিনেশন ওয়েডিং',destd:'ভেন্যু, ভ্রমণ ও আনুষঙ্গিক খরচ।',upcoming:'শিগগিরই আসছে',faqTitle:'কিছু সাধারণ প্রশ্ন।',faqDesc:'বিয়ের বাজেট নিয়ে সিদ্ধান্ত নিন নিশ্চিন্তে।',q1:'বাজেট ক্যালকুলেটর কি বিনামূল্যে?',a1:'হ্যাঁ। এই নমুনা ওয়েবসাইটে অ্যাকাউন্ট ছাড়াই খরচ দেখতে পারবেন।',q2:'প্যাকেজের দাম কি নির্দিষ্ট?',a2:'না। এগুলো নমুনা বাজেট। অতিথি, ভেন্যু, খাবার ও অন্যান্য খরচে মোট পরিবর্তন হবে।',q3:'হিন্দু ও খ্রিষ্টান বিয়ে আছে?',a3:'হ্যাঁ। তিন ধরনের বিয়ের জন্য আলাদা ও পরিবর্তনযোগ্য অনুষ্ঠানের তালিকা রয়েছে।',q4:'ব্যক্তিগত PDF ডাউনলোড করা যাবে?',a4:'পূর্ণ সংস্করণে PDF ও ইমেইল সেবা চালু হবে। এই সংস্করণ কেবল ডিজাইন প্রিভিউ।',footTag:'বাংলাদেশের জন্য আধুনিক বিয়ের বাজেট পরিকল্পনা।',preview:'ডিজাইন প্রিভিউ · বুকিং সেবা নয়।',footLast:'পরিকল্পনা হোক সুন্দর, খরচ হোক হিসাবমতো।',mahrNote:'দেনমোহর আলাদা (৳{m})। এখানে নিবন্ধনের খরচ গণনা করা হয়নি।',withoutMahr:'এই বিয়েতে দেনমোহর প্রযোজ্য নয়।',withinBudget:'আপনার লক্ষ্য বাজেট: ৳{n}',customSelected:'নিজের মতো বাজেট বেছে নেওয়া হয়েছে'}
+      };
+      const ceremonies={muslim:{pre:[['Paan-Chini / family blessings','পানচিনি / পারিবারিক আশীর্বাদ'],['Engagement (optional)','আংটি বদল (ঐচ্ছিক)'],['Mehendi night','মেহেদি সন্ধ্যা'],['Gaye Holud','গায়ে হলুদ'],['Sangeet (optional)','সংগীত / নাচের অনুষ্ঠান (ঐচ্ছিক)']],main:[['Akd / Nikah','আকদ / নিকাহ'],['Bor Jatri & Gate Dhora','বরযাত্রী ও গেট ধরা'],['Wedding meal','বিয়ের ভোজ'],['Rukhsati / farewell','বিদায় / রুখসতি']],post:[['Welcome ceremony','বধূবরণ'],['Bashor / Phool Shojja','বাসর / ফুলশয্যা'],['Walima / Boubhat','ওয়ালিমা / বউভাত'],['Firani / family visit','ফিরানি / পারিবারিক দাওয়াত']]},hindu:{pre:[['Mongolachoron (where practiced)','মঙ্গলাচরণ (প্রচলিত হলে)'],['Ashirbaad','আশীর্বাদ'],['Aiburo Bhaat','আইবুড়ো ভাত'],['Dodhi Mongol & Nandi Mukh','দধিমঙ্গল ও নান্দীমুখ'],['Gaye Holud & Shankha-Pola','গায়ে হলুদ ও শাঁখা-পলা']],main:[['Bor Boron','বরবরণ'],['Saat Paak & Shubho Drishti','সাত পাক ও শুভদৃষ্টি'],['Mala Badal','মালাবদল'],['Sampradan','সম্প্রদান'],['Yagna, Anjali & Saptapadi','যজ্ঞ, অঞ্জলি ও সপ্তপদী'],['Sindoor Daan','সিঁদুরদান']],post:[['Bashi Biye (where practiced)','বাসি বিয়ে (প্রচলিত হলে)'],['Kanakanjali / Bidaay','কনকাঞ্জলি / বিদায়'],['Bodhu Boron','বধূবরণ'],['Bou Bhaat','বউভাত'],['Ashtamangala / return visit','অষ্টমঙ্গলা / ফিরানি']]},christian:{pre:[['Engagement / family blessing','বাগদান / পারিবারিক আশীর্বাদ'],['Church booking','গির্জা বুকিং'],['Premarital preparation','বিবাহপূর্ব প্রস্তুতি'],['Notice / banns (if required)','বিবাহের নোটিশ (প্রযোজ্য হলে)'],['Rehearsal (optional)','রিহার্সাল (ঐচ্ছিক)']],main:[['Church ceremony','গির্জায় বিয়ে'],['Readings, vows & rings','পাঠ, শপথ ও আংটি বদল'],['Blessing & marriage register','আশীর্বাদ ও বিবাহ নিবন্ধন'],['Reception','বিয়ের সংবর্ধনা']],post:[['Family welcome','পারিবারিক অভ্যর্থনা'],['Thanksgiving (optional)','কৃতজ্ঞতা প্রার্থনা (ঐচ্ছিক)'],['Family dinner / visit','দাওয়াত / পারিবারিক সাক্ষাৎ']]}};
+      
+const $=q=>document.querySelector(q),all=q=>[...document.querySelectorAll(q)]
+let bn=false,slide=0,paused=matchMedia('(prefers-reduced-motion: reduce)').matches,stage='pre',s
+const t=(a,b)=>bn?b:a,L=x=>x.split('|')[+bn]||x.split('|')[0],N=n=>Number(n).toLocaleString(bn?'bn-BD':'en-IN'),M=n=>'৳'+N(n),esc=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')
+const faiths=['muslim','hindu','christian'],names=['Muslim|মুসলিম','Hindu|হিন্দু','Christian|খ্রিষ্টান']
+const places=['Home|বাড়ি','Convention centre|কনভেনশন সেন্টার','Restaurant|রেস্তোরাঁ','Mosque|মসজিদ','Temple|মন্দির','Church|গির্জা','Community hall|কমিউনিটি সেন্টার','Garden|বাগান','Destination|দূরের আয়োজন']
+const tips=['Set the table in the courtyard. Allow room for serving and a rain plan.|উঠানে বসার ব্যবস্থা করুন। বৃষ্টি হলে খাবার কোথায় দেবেন, ভেবে রাখুন।','Check hall hours, chairs, electricity and catering rules with the manager.|হল ব্যবস্থাপকের কাছে সময়, আসন, বিদ্যুৎ ও খাবারের শর্ত জানুন।','Reserve a private dining room. Set rent to zero if meals cover it.|আলাদা কক্ষ নিন। খাবারের দামেই ভাড়া থাকলে ভাড়া শূন্য রাখুন।','Arrange a quiet nikah with the mosque committee. Agree where to serve lunch.|কমিটির সঙ্গে নিকাহর সময় ঠিক করুন। আপ্যায়নের জায়গা আলাদা করে দেখুন।','Confirm the auspicious time, mandap and offerings with the priest and temple office.|পুরোহিত ও মন্দির কর্তৃপক্ষের সঙ্গে লগ্ন, মণ্ডপ ও উপকরণ ঠিক করুন।','Ask the parish office about preparation, the service and a nearby reception.|গির্জা কার্যালয়ে প্রস্তুতি ও প্রার্থনার সময় জেনে কাছেই ভোজ রাখুন।','Ask the caretaker about kitchen, seating and cleaning.|রান্নাঘর, আসন ও পরিষ্কারের খরচ জেনে নিন।','Plan shade, lighting and an indoor alternative.|ছায়া, আলো ও বৃষ্টির বিকল্প ব্যবস্থা রাখুন।','Confirm access and a sheltered space with your host.|আয়োজকের সঙ্গে যাতায়াত ও ছাউনির ব্যবস্থা নিশ্চিত করুন।']
+const dest=[
+['Cox’s Bazar|কক্সবাজার','A seaside walk and a family lunch at the guesthouse.|সমুদ্রপাড়ে ছবি তুলে অতিথিশালায় ঘরোয়া ভোজ।',30000,10,6000],
+['Maheshkhali|মহেশখালী','Cross together by boat, then gather in a courtyard.|একসঙ্গে নৌকা পেরিয়ে উঠানে বসুক বিয়ের আসর।',50000,15,9000],
+['Chattogram|চট্টগ্রাম','A garden lunch near the hills.|পাহাড়ের পাশে বাগানে দুপুরের ভোজ।',100000,30,18000],
+['Sylhet tea gardens|সিলেটের চা-বাগান','Tea at dusk on a bungalow veranda. Ask the estate for access.|বাগানের অনুমতি নিয়ে বাংলোর বারান্দায় বিকেলের চা।',150000,40,30000],
+['Rangamati|রাঙামাটি','Lakeside vows and dinner on a covered terrace.|হ্রদের ধারে অনুষ্ঠান, ছাওনি দেওয়া বারান্দায় ভোজ।',250000,50,55000],
+['Sajek|সাজেক','A hilltop lodge at sunrise. Confirm local travel access.|ভোরের পাহাড়ে কটেজে আয়োজন। আগে চলাচলের অনুমতি জেনে নিন।',500000,70,120000],
+['Sunamganj houseboat|সুনামগঞ্জের হাওর','A houseboat gathering at sunset. Confirm vessel capacity and weather.|সূর্যাস্তে হাউসবোটে মিলনমেলা। আবহাওয়া ও নৌকার ধারণক্ষমতা যাচাই করুন।',1000000,100,250000]]
+const targets=[20000,50000,100000,250000,500000,1000000,2000000,0]
+const plans=['Just Us|আপনজন','Family Table|ঘরোয়া বিয়ে','Together|প্রিয়জনের মেলা','Grand Gathering|উৎসব','Garden Party|ফুলের আসর','The Wedding Weekend|দুই দিনের উৎসব','Grand Signature|রাজকীয় আয়োজন','Custom|নিজের মতো']
+const groups=['Photos, car & flowers|ছবি, গাড়ি ও ফুল','Gift for the bride|কনের জন্য বরের উপহার','Groom’s wardrobe|বরের পোশাক ও সাজ','Family & extras|পরিবার ও আনুষঙ্গিক','Celebrations|বাড়তি অনুষ্ঠান','Two nights away|দুই রাতের সফর']
+const fee=m=>m>500000?7000+Math.ceil((m-500000)/100000)*100:Math.max(200,Math.ceil(m/1000)*14)
+function base(i,f=0,d=-1){
+const trip=d>=0,j=trip?0:i,at=a=>a[j],target=trip?dest[d][2]:targets[i]
+const x={i,f,d,target,g:trip?dest[d][3]:at([10,25,60,150,200,300,500,10]),rate:trip?(d?600:300):at([300,400,500,700,950,1250,1600,300]),v:trip?8:at([0,0,1,1,7,1,1,0]),rent:trip?(d===1?4500:d?target*.15:0):at([0,0,20000,45000,90000,180000,350000,0]),m:trip?(d?5000:1000):at([3000,10000,10000,20000,50000,100000,200000,0]),k:(!trip&&i===0)?5000:10000,note:'',name:'',rows:[]}
+function add(group,name,a,on=true,id=''){x.rows.push({group,name,a:Math.round(a),on,id})}
+add(1,'Small gold ring|ছোট সোনার আংটি',at([5000,10000,10000,15000,25000,45000,75000,5000]),true,'ring')
+add(0,'Photography|ফটোগ্রাফি',at([2000,2000,2000,5000,12000,22000,45000,2000]),trip||j<7)
+add(0,'Video & editing|ভিডিও ও সম্পাদনা',at([5000,5000,5000,8000,14000,25000,50000,5000]),j>=2&&j<7)
+add(0,'Wedding car|বিয়ের গাড়ি',j>3&&j<7?15000:5000,j>=2&&j<7)
+add(0,'Car flowers|গাড়ির ফুল',j>=3?5000:3000,j>=2&&j<7)
+add(0,'Stage & lighting|মঞ্চ ও আলোকসজ্জা',at([5000,5000,5000,10000,30000,65000,140000,5000]),j>=3&&j<7)
+add(2,'Panjabi & pajama|পাঞ্জাবি ও পায়জামা',3000,j>0&&j<7)
+add(2,'Sherwani|শেরওয়ানি',12000,j>=4&&j<7)
+add(2,'Shoes|জুতা',1500,j>=3&&j<7)
+add(2,'Grooming|চুল ও দাড়ির যত্ন',500,false)
+add(2,'Watch|ঘড়ি',5000,false)
+add(3,'Family gifts|পরিবারের উপহার',at([3000,3000,1500,3000,10000,25000,50000,3000]),j>0&&j<7)
+add(3,'Sweets|মিষ্টি',1000,!trip&&j<=1)
+add(3,'Invitations|আমন্ত্রণপত্র',2000,false)
+if(j>=4&&j<7)add(4,'Gaye Holud|গায়ে হলুদ',at([0,0,0,0,15000,40000,85000]),true,'holud')
+if(j>=5&&j<7)add(4,'Walima or family reception|বউভাতের আয়োজন',j===5?50000:100000,true,'reception')
+if(trip){
+add(5,'Couple’s room · two nights|দুজনের এক কক্ষ · দুই রাত',dest[d][4])
+add(5,'Local transfers|স্থানীয় যাতায়াত',d?target*.1:2000)
+if(d>=2)add(5,'Venue styling|অনুষ্ঠানস্থল সাজানো',target*.09)
+if(d>=3)add(5,'Setup & coordination|আয়োজনের তদারকি',target*.12)
+if(d>=5)add(5,'Seating, sound & lights|আসন, শব্দ ও আলো',target*.16)}
+let diff=target-total(x)
+if(diff>0)add(3,'Reserve · uncommitted|হাতে রাখা টাকা',diff,true,'reserve')
+return x}
+const legal=x=>x.f?0:fee(x.m)+x.m,total=x=>legal(x)+x.k+x.rent+x.g*x.rate+x.rows.reduce((a,r)=>a+(r.on?r.a:0),0)
+const main=x=>L(['Nikah|নিকাহ','Wedding rites|বিবাহের আচার','Church service|গির্জায় বিয়ে'][x.f])
+const off=x=>L(['Kazi service budget|কাজির পারিশ্রমিক','Priest & supplies|পুরোহিত ও পূজার সামগ্রী','Church arrangements|গির্জার আয়োজন'][x.f])
+const label=x=>L(x.d<0?plans[x.i]:dest[x.d][0])
+function lines(x){return [[main(x)+' · '+L(places[x.v]),x.rent],[t('Catering · ','আপ্যায়ন · ')+N(x.g)+t(' guests × ',' জন × ')+M(x.rate),x.g*x.rate],[off(x),x.k],...x.f?[]:[[t('Mahr','দেনমোহর'),x.m],[t('Registration','নিবন্ধন'),fee(x.m)]],...x.rows.filter(r=>r.on).map(r=>[r.custom?esc(r.name):L(r.name),r.a])]}
+const row=(a,b)=>'<div class="row"><span>'+a+'</span><b>'+M(b)+'</b></div>',list=x=>lines(x).map(a=>row(...a)).join('')
+const btn=(a,fn,primary=false)=>'<button class="btn '+(primary?'btn-wine':'btn-light')+'" onclick="'+fn+'">'+a+'</button>'
+let dark=matchMedia('(prefers-color-scheme: dark)').matches
+const paths=['home','plans','planner','rituals','explore','travel']
+let page=paths.includes(location.hash.slice(1))?location.hash.slice(1):document.body.dataset.page||'home'
+function height(){let h=$('header').offsetHeight;document.documentElement.style.setProperty('--top',h+'px');return h}
+const reduced=()=>matchMedia('(prefers-reduced-motion: reduce)').matches
+function reveal(el,instant=false){
+if(!el)return
+const y=el.getBoundingClientRect().top+window.scrollY-height()
+window.scrollTo({top:Math.max(0,Math.round(y)),behavior:instant||reduced()?'auto':'smooth'})
+}
+function route(){
+for(const a of all('#nav a'))a.setAttribute('aria-current',a.hash==='#'+page?'page':'false')
+document.title=t('Amader Biye','আমাদের বিয়ে')+' · '+$('#nav a[href="#'+page+'"]').textContent
+}
+function go(p,instant=false){
+if(!paths.includes(p))return
+page=p
+if(location.hash!=='#'+p){try{history.pushState(null,'','#'+p)}catch{}}
+route();reveal(document.getElementById(p),instant)
+}
+function arrange(){
+let main=$('.planner-main'),nodes=Array.from(main.children),idx=nodes.map(e=>e.tagName)
+let cuts=[0,idx.indexOf('H3'),nodes.indexOf($('#rows'))-2,idx.indexOf('HR')+1,nodes.length]
+let labels=['Budget & tradition|বাজেট ও রীতি','Guests & venue|অতিথি ও অনুষ্ঠানস্থল','Shopping & extras|কেনাকাটা ও অন্যান্য','Save your plan|হিসাব সংরক্ষণ']
+let note=main.querySelector('.note');if(note){const tip=document.createElement('details');tip.className='help';tip.innerHTML='<summary>'+t('How are Kazi fees calculated?','কাজির খরচ কীভাবে ধরবেন?')+'</summary>';tip.appendChild(note);nodes[nodes.indexOf(note)]=tip}
+let head=$('#planner .sectionhead');head.remove()
+labels.forEach((v,i)=>{
+let box=document.createElement('div')
+box.className='screen';box.id='part'+i
+box.innerHTML='<div class="sectiontag">'+N(i+1)+' / '+N(4)+'</div><h2 class="serif">'+L(v)+'</h2>'
+for(let n of nodes.slice(cuts[i],cuts[i+1]))box.appendChild(n)
+let controls=document.createElement('div');controls.className='forward'
+controls.innerHTML=(i?btn('↑ '+t('Back','আগের ধাপ'),'part('+(i-1)+')'):'<span></span>')+(i<3?btn(L(labels[i+1])+' ↓','part('+(i+1)+')',true):btn(t('Back to top ↑','শুরুতে ফিরুন ↑'),"go('home')"))
+box.appendChild(controls);main.appendChild(box)
+})
+$('#planner .wrap').appendChild(head);head.hidden=true
+let strip=document.createElement('div');strip.id='compact';$('.planner').before(strip)
+strip.onclick=()=>go('planner')
+let foot=$('.footer .wrap')
+foot.innerHTML='<div class="rights"><a href="#home">'+t('© 2026 Amader Biye. All rights reserved.','© ২০২৬ আমাদের বিয়ে। সর্বস্বত্ব সংরক্ষিত।')+'</a><a href="#home">'+t('Back to top ↑','শুরুতে ফিরুন ↑')+'</a></div><p>'+foot.textContent+'</p>'
+let arrow=document.createElement('button');arrow.className='down';arrow.setAttribute('aria-label',t('See how it works','যেভাবে কাজ করে'));arrow.textContent='↓';arrow.onclick=()=>reveal($('#process'));$('#home').appendChild(arrow)
+$('#process').appendChild(Object.assign(document.createElement('button'),{className:'down',innerText:'↓',onclick:()=>go('planner'),title:t('Start planning','পরিকল্পনা শুরু করুন')}))
+height()
+}
+function part(i){const el=$('#part'+i);if(!i){go('planner');return}
+let extra=$('#compact').offsetHeight
+window.scrollTo({top:Math.round(el.getBoundingClientRect().top+scrollY-height()-extra),behavior:reduced()?'auto':'smooth'})}
+window.addEventListener('resize',height)
+let waiting=false
+window.addEventListener('scroll',()=>{if(waiting)return;waiting=true;requestAnimationFrame(()=>{
+waiting=false;let current='home'
+for(let x of all('main>section'))if(x.getBoundingClientRect().top<innerHeight*.32&&paths.includes(x.id))current=x.id
+if(current!==page){page=current;route()}
+})},{passive:true})
+function choose(i,d=-1){let old=s;s=base(i,s.f,d);s.name=old.name;s.note=old.note;draw();go('planner')}
+function picker(){return '<label class="field">'+t('Switch package','প্ল্যান বদলান')+'<select id="picker" onchange="pick(this.value)">'+plans.map((p,i)=>'<option value="'+i+'">'+L(p)+(i===7?'':' · '+M(targets[i])+(i===6?'+':''))+'</option>').join('')+dest.map(([n,,amount],i)=>'<option value="d'+i+'">'+L(n)+' · '+M(amount)+'</option>').join('')+'</select></label>'}
+function pick(v){if(v.startsWith('d'))choose(0,+v.slice(1));else choose(+v)}
+function commit(e){
+if(e.id==='in-target'&&!$('#limitOnly').checked){
+let i=targets.indexOf(val(e));if(val(e)>2000000)i=6
+if(i>=0&&i!==7&&(s.i!==i||s.d>=0||val(e)===targets[i])){
+const n=val(e);choose(i);s.target=n;$('#in-target').value=n;sum();return}
+}
+e.value=val(e);sum()}
+function description(x){return (x.d>=0?label(x):x.v===0?t('Wedding at home','বাড়িতে বিয়ের আয়োজন'):L(places[x.v]))+' · '+N(x.g)+t(' guests',' জন অতিথি')}
+function paint(){document.body.classList.toggle('dark',dark);$('#mode').textContent=dark?'☀':'☾';$('#mode').title=dark?t('Light mode','লাইট মোড'):t('Dark mode','ডার্ক মোড');$('#mode').setAttribute('aria-label',dark?t('Light mode','হালকা রং'):t('Dark mode','গাঢ় রং'))}
+function eventScroll(){reveal($('#eventList'))}
+function carousel(){
+let x=base(slide,s.f),a=lines(x),parts=[[L(places[x.v]),x.rent],[t('Guest catering','অতিথি আপ্যায়ন')+' · '+N(x.g)+' × '+M(x.rate),x.rate*x.g],[off(x),x.k],...x.f?[]:[[t('Mahr & registration','দেনমোহর ও নিবন্ধন'),legal(x)]],[t('Shopping & services','কেনাকাটা ও অন্যান্য'),total(x)-x.rent-x.g*x.rate-x.k-legal(x)]],cols=['#b79066','#193f60','#235948','#d89692','#637784']
+$('#slide').innerHTML='<div class="demo-header"><b>'+t('Wedding plans','বিয়ের পরিকল্পনা')+'</b><div class="dotset">'+[0,1,2].map(j=>'<button aria-label="'+L(plans[j])+'" aria-pressed="'+(slide===j)+'" onclick="slide='+j+';carousel()">●</button>').join('')+'<button aria-label="'+(paused?'Play':'Pause')+'" onclick="paused=!paused;carousel()">'+(paused?'▶':'Ⅱ')+'</button></div></div><div class="demo-body"><div class="tiny">'+label(x)+'</div><div class="total">'+M(total(x))+'</div><div class="small">'+description(x)+'</div><div class="bar">'+parts.map(([n,v],i)=>'<span style="background:'+cols[i]+';width:'+v/x.target*100+'%"></span>').join('')+'</div>'+parts.map(([n,v],i)=>'<div class="demo-item"><i style="background:'+cols[i]+'"></i><div class="title">'+n+'</div><b>'+M(v)+'</b></div>').join('')+'</div><div class="demo-foot">'+t('Illustrative costs','নমুনা হিসাব')+btn(t('Use this plan →','এভাবে সাজান →'),'choose('+slide+')')+'</div>'}
+setInterval(()=>{if(!paused&&page==='home'&&!document.hidden&&!$('#slide').matches(':focus-within')){slide=(slide+1)%3;carousel()}},6500)
+function card(x){
+let active=x.i===s.i&&x.d===s.d,trip=x.d>=0
+return '<article class="price '+(active?'recommended':'')+'"><h3>'+label(x)+'</h3><div class="amount">'+(x.target?M(x.target)+(x.i===6?'+':''):t('Any budget','নিজের বাজেট'))+'</div><p>'+(trip?L(dest[x.d][1])+'<br>':'')+description(x)+'<br>'+main(x)+' · '+t('Guest catering','অতিথি আপ্যায়ন')+'<br>'+t('Gold ring','সোনার আংটি')+' · '+M(x.rows[0].a)+(x.i>=4&&x.i<7?'<br>+ '+t('Gaye Holud','গায়ে হলুদ'):'')+(x.i>=5&&x.i<7?'<br>+ '+t('Reception','বউভাত'):'')+'</p><details><summary>'+t('Full breakdown','খরচের তালিকা')+'</summary><div>'+list(x)+row(t('Total','মোট'),total(x))+'<p>'+t('Outside this plan · mehendi','আলাদা খরচ · মেহেদি')+(x.i<4||x.i===7?t(', holud',', হলুদ'):'')+(x.i<5||x.i===7?t(', reception',', বউভাত'):'')+(trip?t(', intercity fares and guest rooms',', দূরপাল্লার ভাড়া ও অতিথিদের থাকার খরচ'):'')+'</p></div></details>'+btn(t('Choose plan →','এই প্ল্যান বাছুন →'),'choose('+x.i+','+x.d+')',active)+'</article>'}
+function field(n,key){return '<label class="field">'+n+'<input type="number" min="0" id="in-'+key+'" value="'+s[key]+'" oninput="s.'+key+'=val(this);sum()" onchange="commit(this)"></label>'}
+const val=e=>Math.min(1e10,Math.round(Math.max(0,+e.value||0)))
+function faith(){return '<div class="stack">'+names.map((n,i)=>'<button class="choice" aria-pressed="'+(s.f===i)+'" onclick="switchF('+i+')">'+L(n)+'</button>').join('')+'</div>'}
+function switchF(f){if(f===s.f)return
+let prev=s,old=base(s.i,s.f,s.d)
+if(JSON.stringify({...s,name:'',note:''})===JSON.stringify(old)){s=base(s.i,f,s.d);s.name=prev.name;s.note=prev.note}
+else{s.f=f;s.rows=s.rows.filter(r=>!r.id||['ring','reserve','holud','reception'].includes(r.id)||r.custom)}
+if([3,4,5].includes(s.v))s.v=3+f
+draw()}
+function editor(){
+return '<div class="planner"><aside class="planner-side"><div class="sectiontag">'+t('Groom’s budget','বরপক্ষের বাজেট')+'</div><h3 class="serif" id="selected">'+label(s)+'</h3>'+picker()+'<div id="balance"></div><ul>'+['Change any item or price|পছন্দমতো খরচ রাখুন বা বাদ দিন','Compare quotes with the same guest count|একই অতিথিসংখ্যায় দর মিলিয়ে দেখুন','Save your plan and print a PDF|হিসাব রাখুন, পিডিএফও নিন','Coming soon · we’ll connect you with local providers and help compare prices|শিগগিরই সাশ্রয়ী দর খুঁজতে ও সেবাদাতার সঙ্গে যোগাযোগ করতে আমরা পাশে থাকব'].map(x=>'<li><span class="checkdot">✓</span>'+L(x)+'</li>').join('')+'</ul>'+btn(t('Compare plans','প্ল্যান তুলনা করুন'),"go(\'plans\')")+'</aside><div class="planner-main"><b>'+t('Wedding tradition','বিয়ের ধরন')+'</b>'+faith()+
+'<div class="formrow">'+field(t('Budget · ৳','বাজেট · ৳'), 'target')+field(off(s)+' · ৳','k')+'</div><label class="row"><input type="checkbox" id="limitOnly">'+t('Keep my current items when I enter a package price','প্ল্যানের সমান বাজেট লিখলেও আমার খরচের তালিকা বদলাবেন না')+'</label>'+
+(s.f?'':'<div class="formrow">'+field(t('Mahr','দেনমোহর')+' ('+label(s)+') · ৳','m')+'<div><b id="reg"></b><div class="small">'+t('Through ৳5 lakh, ৳14 per ৳1,000 or part, minimum ৳200. Above that, add ৳100 per extra lakh or part.','৫ লাখ পর্যন্ত প্রতি হাজার বা তার অংশে ১৪ টাকা, ন্যূনতম ২০০ টাকা। এরপর বাড়তি প্রতি লাখ বা তার অংশে ১০০ টাকা।')+' <a style="text-decoration:underline" href="https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dr-chandpur/2026/9/44410cb1-22ee-4df2-ac4f-ed4fe1a7bfee.pdf#page=4" target="_blank">'+t('Fee table','ফির তালিকা')+'</a></div></div></div><p class="note">'+t('Kazi allowance','কাজির জন্য এই প্ল্যানে ধরা হয়েছে')+' '+M(base(s.i,s.f,s.d).k)+' ('+label(s)+t('). ',')। ')+t('This is a planning amount. Enter only extra charges outside registration, or zero. Use your agreed Mahr.','এটি নমুনা হিসাব। নিবন্ধন ফি বাদে কাজির সঙ্গে যে পারিশ্রমিক ঠিক হয়েছে, শুধু সেটুকু লিখুন। বাড়তি খরচ না হলে ০ দিন। দেনমোহরের ঘরে আপনাদের নির্ধারিত অঙ্ক বসান।')+'</p>')+
+'<h3>'+main(s)+'</h3><div class="formrow">'+field(t('Wedding guests','অতিথির সংখ্যা'),'g')+field(t('Guest catering · from ৳300 each','জনপ্রতি খাবার · ৩০০ টাকা থেকে'),'rate')+
+'<label class="field">'+t('Venue','অনুষ্ঠানস্থল')+'<select onchange="venue(+this.value)">'+places.map((x,i)=>'<option value="'+i+'" '+(i===s.v?'selected':'')+'>'+L(x)+'</option>').join('')+'</select></label>'+field(t('Venue allowance · ৳','স্থানভাড়া · ৳'),'rent')+'</div><p id="tip" class="note">'+L(tips[s.v])+'</p>'+
+'<h3>'+t('Make it yours','আপনার পছন্দের তালিকা')+'</h3><p class="small">'+t('The groom’s budget includes a gold ring as a gift. Check its weight and price locally. Untick anything you don’t need.','কনের জন্য সোনার আংটি বরপক্ষের উপহার হিসেবে ধরা হয়েছে। কেনার আগে ওজন ও দর মিলিয়ে নিন। যা লাগবে না তার টিক তুলে দিন।')+'</p><div id="rows"></div><div class="stack">'+btn(t('Choose ceremonies','অনুষ্ঠান বাছুন'),"go(\'rituals\')")+'</div><h3>'+t('Add an expense','নতুন খরচ')+'</h3><form id="add"><select aria-label="Category">'+groups.map((g,i)=>'<option value="'+i+'">'+L(g)+'</option>').join('')+'</select><div class="row"><input required maxlength="90" placeholder="'+t('Product or service','পণ্য বা সেবার নাম')+'"><input required type="number" min="0" placeholder="৳"><button class="btn btn-wine">+</button></div></form><hr style="border:1px solid var(--line)"><input aria-label="Name" placeholder="'+t('Couple’s names','বর ও কনের নাম')+'" value="'+esc(s.name)+'" oninput="s.name=this.value"><h3>'+t('Things to remember','জরুরি কথা লিখে রাখুন')+'</h3><textarea rows="4" oninput="s.note=this.value" placeholder="'+t('Deposits, phone numbers, menu, booking dates…','অগ্রিম, ফোন নম্বর, খাবারের তালিকা, বুকিংয়ের তারিখ…')+'">'+esc(s.note)+'</textarea><div id="bill"></div><div class="stack">'+btn(t('Save on device','সেভ করুন'),'save()',true)+btn(t('Print / PDF','প্রিন্ট / পিডিএফ'),'pdf()')+btn(t('Contact a provider','সেবাদাতার সঙ্গে যোগাযোগ'),'soon()')+'</div><small id="msg"></small></div></div>'}
+function venue(i){s.v=i;s.rent=[0,20000,5000,0,0,0,10000,10000,0][i];$('#tip').textContent=L(tips[i]);$('#in-rent').value=s.rent;sum()}
+function rows(open=-1){
+$('#rows').innerHTML=groups.map((g,i)=>'<details '+(open===i||open<0&&i===1?'open':'')+'><summary>'+L(g)+' · <span id="sub'+i+'"></span></summary><div>'+s.rows.map((r,j)=>r.group!==i?'':'<div class="row"><input aria-label="Include" type="checkbox" '+(r.on?'checked':'')+' onchange="s.rows['+j+'].on=this.checked;this.nextElementSibling.nextElementSibling.disabled=!this.checked;sum()"><label for="p'+j+'">'+(r.custom?esc(r.name):L(r.name))+'</label><input id="p'+j+'" type="number" min="0" '+(r.on?'':'disabled')+' value="'+r.a+'" oninput="s.rows['+j+'].a=val(this);sum()" onchange="this.value=s.rows['+j+'].a">'+(r.custom?btn('×','s.rows.splice('+j+',1);rows('+i+')'):'')+'</div>').join('')+(i===4?'<div class="small">'+t('Select extra events in the ceremony guide below.','নিচের তালিকা থেকে বাড়তি অনুষ্ঠান যোগ করুন।')+'</div>':'')+'</div></details>').join('')
+sum()}
+function sum(){
+$('#selected').textContent=label(s);$('#picker').value=s.d>=0?'d'+s.d:s.i;let delta=s.target-total(s),html='<div class="amount">'+M(total(s))+'</div>'+(!s.target?'':row(t('Target','বাজেট'),s.target)+row(delta<0?t('Over budget','বেশি'):t('Left','বাকি'),Math.abs(delta)))
+$('#compact').innerHTML='<b>'+label(s)+' ↑</b><span>'+M(total(s))+(s.target?' / '+M(s.target):'')+'</span>';$('#balance').innerHTML=html+'<p class=small>'+description(s)+'</p>';$('#bill').innerHTML='<details><summary>'+t('Full breakdown','সম্পূর্ণ হিসাব')+'</summary>'+list(s)+'</details>'+html
+if(!s.f)$('#reg').textContent=t('Registration ','নিবন্ধন ')+M(fee(s.m))
+groups.forEach((g,i)=>$('#sub'+i).textContent=M(s.rows.reduce((a,r)=>a+(r.on&&r.group===i?r.a:0),0)))
+all('[data-e]').forEach(b=>b.textContent=s.rows.some(r=>r.id===b.dataset.e&&r.on)?t('In plan · edit','তালিকায় আছে · বদলান'):t('Add to plan','যোগ করুন'))
+$('#msg').textContent=t('Changes stay here until you save. A new plan replaces edits.','পরিবর্তনের পর সেভ করুন। নতুন প্ল্যান বাছলে বর্তমান হিসাব বদলে যাবে।')}
+function save(){try{localStorage.setItem('amader4',JSON.stringify({s,bn}));$('#msg').textContent=t('Saved in this browser.','এই ব্রাউজারে সেভ হয়েছে।')}catch{$('#msg').textContent=t('Storage unavailable. Save as PDF.','সেভ হয়নি। পিডিএফ করে রাখুন।')}}
+function pdf(){$('#report').innerHTML='<h2>আমাদের বিয়ে</h2><h1>'+esc(s.name)+'</h1>'+label(s)+' · '+main(s)+list(s)+$('#balance').innerHTML+'<p style="white-space:pre-wrap">'+esc(s.note)+'</p>';window.print()}
+function soon(){$('dialog h2').textContent=t('Coming soon','শিগগিরই আসছে');$('dialog p').textContent=t('We’re working on full event planning and introductions to local providers. No booking was made.','পুরো আয়োজনের দায়িত্ব নেওয়া ও সেবাদাতার সঙ্গে যোগাযোগ করিয়ে দেওয়ার কাজ চলছে। কোনো বুকিং হয়নি।');$('dialog').showModal()}
+
+ceremonies.muslim.pre.push(['Rong Khela','রংখেলা'])
+ceremonies.muslim.main.splice(2,0,['Shoe hiding','জুতা চুরি'])
+ceremonies.hindu.pre.push(['Adhibas & gifts','অধিবাস ও তত্ত্ব'])
+ceremonies.hindu.post.push(['Kaal Ratri','কালরাত্রি'],['Flower canopy','ফুলশয্যা'])
+ceremonies.christian.pre.push(['Bridal shower','ব্রাইডাল শাওয়ার'],['Gaye Holud','গায়ে হলুদ'])
+const guide=[
+[0,2000,'A family welcome|দুই পরিবারের পরিচয়','Set out paan, sweets and a tray for blessings. Agree on the date over tea. Order sweets locally and confirm seating with the hosts.|পান, মিষ্টি ও বরণডালা সাজিয়ে রাখুন। চায়ের আসরে তারিখ নিয়ে কথা বলুন। স্থানীয় মিষ্টির দোকানে অর্ডার দিয়ে বাড়ির বসার জায়গা ঠিক করুন।'],
+[1,3000,'Colour and music|রং আর গানের আসর','Lay out washable mats, flowers and towels. Confirm the artist’s hours and music rules with the venue.|ধোয়া যায় এমন চাদর, ফুল ও তোয়ালে রাখুন। শিল্পীর সময় ও গান বাজানোর নিয়ম আয়োজকের সঙ্গে ঠিক করুন।'],
+[2,5000,'Rings and blessings|আংটি আর শুভকামনা','Check sizes with a jeweller. Prepare a ring tray and choose someone to bring it forward. Allow for rings separately.|গয়নার দোকানে মাপ মিলিয়ে নিন। আংটির ডালা কে আনবেন ঠিক করুন। আংটির দাম আলাদা রাখুন।'],
+[3,0,'The marriage contract|সম্মতি ও কাবিননামা','Agree the Mahr, then ask your local licensed registrar about documents, witnesses, location and fee receipt. Costs are in the calculator.|দেনমোহর ঠিক করে স্থানীয় অনুমোদিত নিকাহ নিবন্ধকের সঙ্গে কাগজপত্র, সাক্ষী, স্থান ও রসিদ নিয়ে কথা বলুন। খরচ মূল হিসাবে আছে।'],
+[4,1000,'At the mandap|বিয়ের মণ্ডপে','Ask the priest to confirm the order and materials. Arrange a piri, leaves, garlands and offerings through a florist and the temple office as needed.|পুরোহিতের কাছে ক্রম ও উপকরণ জেনে নিন। প্রয়োজনমতো পিঁড়ি, পানপাতা, মালা ও পূজার সামগ্রী রাখুন। ফুলের দোকান ও মন্দিরে আগেই কথা বলুন।'],
+[5,0,'Church arrangements|গির্জার প্রস্তুতি','Ask the parish office about the date, preparation, readings and witnesses. Check which arrangements the church provides.|গির্জার কার্যালয়ে তারিখ ও প্রস্তুতির নিয়ম জেনে নিন। পাঠ ও সাক্ষীর দায়িত্ব ভাগ করুন। গির্জা থেকে কী পাওয়া যাবে জেনে নিন।'],
+[6,6000,'A shared meal|একসঙ্গে খাওয়াদাওয়া','Confirm headcount and dietary needs. Request an itemised menu from a caterer. This example covers 20 plates at ৳300. Skip if counted already.|কতজন খাবেন ও কার কী খাবার প্রয়োজন জেনে রাঁধুনির কাছে দর নিন। নমুনায় ২০ জনের জন্য জনপ্রতি ৩০০ টাকা। আগে ধরলে আবার যোগ করবেন না।'],
+[7,2500,'Flowers at home|ঘর সাজানো','Measure the space, choose low-scent flowers and confirm delivery and removal with a local florist.|ঘরের মাপ নিয়ে হালকা গন্ধের ফুল বাছুন। ফুলের দোকানের সঙ্গে সাজানো ও খুলে নেওয়ার সময় ঠিক করুন।'],
+[8,1500,'Family travel|পরিবারের যাত্রা','Agree on a pickup point, headcount and return time. Check the full fare with a local driver.|যাত্রার স্থান, যাত্রীসংখ্যা ও ফেরার সময় মিলিয়ে নিন। স্থানীয় গাড়িচালকের কাছে যাওয়া–আসার ভাড়া জেনে নিন।'],
+[0,500,'Family fun|পরিবারের আনন্দ','Ask relatives to host the game. Agree on a small gift in advance. No separate booking is needed.|আত্মীয়দের মধ্যে একজনকে দায়িত্ব দিন। মজার ছলে উপহার দিলে আগেই সীমা ঠিক করুন। আলাদা বুকিং লাগবে না।']]
+const maps=[[[0,2,1,1,1,1],[3,8,9,6,8],[0,7,6,6]],[[0,0,6,4,1,4],[4,4,4,4,4,4],[7,8,0,6,6,7,7]],[[2,5,5,5,5,0,1],[5,5,5,6],[0,5,6]]]
+const stages=['pre','main','post']
+function events(){
+$('#festival').innerHTML=faith()
+$('#eventList').innerHTML='<div class="stages">'+stages.map(x=>'<button aria-pressed="'+(x===stage)+'" onclick="stage=\''+x+'\';events();eventScroll()">'+dict[bn?'bn':'en'][x]+'</button>').join('')+'</div>'+ceremonies[faiths[s.f]][stage].map(([en,b],i)=>{
+let [pic,cost,desc,how]=guide[maps[s.f][stages.indexOf(stage)][i]],id=en==='Gaye Holud'?'holud':/Walima|Bou Bhaat|^Reception/.test(en)?'reception':stage+i
+return '<details><summary>'+(bn?b:en)+'<small>'+L(desc)+'</small></summary><div><div class="pic" style="background-position:'+pic%3*50+'% '+Math.floor(pic/3)*50+'%"></div><p>'+L(how)+'</p><b>'+t('Estimate ','আনুমানিক ')+M(cost||s.k+legal(s))+'</b><div class="stack">'+(cost?'<button class="btn btn-wine" data-e="'+id+'" onclick="addEvent('+i+',\''+id+'\','+cost+')"></button>':btn(t('View costs','হিসাব দেখুন'),"go(\'planner\')"))+btn(t('Book this event','বুক করুন'),'soon()')+'</div></div></details>'}).join('')
+sum()}
+function addEvent(i,id,a){let r=s.rows.find(r=>r.id===id);if(r)r.on=true;else s.rows.push({name:ceremonies[faiths[s.f]][stage][i].join('|'),group:4,id,a,on:true});rows(4);part(2)}
+function sec(id,name,content,cl='white'){return '<section class="section '+cl+'" id="'+id+'"><div class="wrap"><div class="sectionhead"><h2 class="serif">'+L(name)+'</h2></div>'+content+'</div></section>'}
+function draw(){
+document.title=t('Amader Biye · Wedding planner','আমাদের বিয়ে · বিয়ের খরচের হিসাব')
+document.body.classList.toggle('bn',bn);document.documentElement.lang=bn?'bn':'en'
+all('header [data-i18n]').forEach(x=>x.textContent=dict[bn?'bn':'en'][x.dataset.i18n]);$('#langBtn').textContent=bn?'English':'বাংলা';$('#nav a:last-child').textContent=t('Destinations','দূরে বিয়ে');$('#venues').textContent=t('Venues','অনুষ্ঠানস্থল');$('#nav a').textContent=t('Home','হোম');paint()
+$('main').innerHTML='<section id="home" class="hero"><div class="wrap hero-grid"><div><div class="eyebrow"><span class="line"></span>'+t('Weddings in Bangladesh','বিয়ের আয়োজন')+'</div><h1 class="serif">'+t('A small wedding.<br><em>A day to remember.</em>','অল্প আয়োজনেও<br><em>জমে উঠুক বিয়ে।</em>')+'</h1><p class="lead">'+t('A table for ten or a hall full of cousins? Start with the people you love and see what your day could cost.','ছাদে দশজনের পাত পেড়ে খাওয়া, নাকি পুরো পরিবার নিয়ে হলভর্তি হইচই? যেভাবেই হোক, আগে খরচটা মিলিয়ে নিন।')+'</p><div class="hero-actions">'+btn(t('Build a budget ↗','বাজেট তৈরি করুন ↗'),"go(\'planner\')",true)+btn(t('Explore plans →','প্ল্যান দেখে নিন →'),"go(\'plans\')")+'</div><p class="small">'+t('Start at ৳20,000 · No sign-up needed','২০ হাজার টাকার নমুনা দিয়ে শুরু করুন। অ্যাকাউন্ট লাগবে না।')+'</p></div><div class="demo" id="slide"></div></div></section>'+
+sec('process','From the first conversation to the big day|কথা পাকা থেকে বিয়ের দিন','<div class="steps">'+['Choose a tradition|রীতি বেছে নিন','Pick the celebrations|অনুষ্ঠান ঠিক করুন','Set a spending limit|খরচের সীমা ঠিক করুন','Save your plan|হিসাব রেখে দিন'].map((n,i)=>'<div class="step"><span class="step-number">0'+N(i+1)+'</span><h3>'+L(n)+'</h3><p>'+L(['Start with your family customs.|আপনারা যেভাবে বিয়ে করেন, সেভাবেই শুরু করুন।','Add mehendi or holud only if you want to.|ইচ্ছে হলে মেহেদি বা হলুদ রাখুন।','Adjust shopping, meals and venue costs.|কেনাকাটা, খাবার ও ভাড়ার হিসাব মিলিয়ে নিন।','Print a PDF. Provider introductions are coming soon.|পিডিএফ নিন। সেবাদাতার সঙ্গে যোগাযোগের সুবিধা শিগগিরই আসছে।'][i])+'</p></div>').join('')+'</div>')+
+sec('planner','Let’s work it out together.|চলুন, একসঙ্গে হিসাব করি।',editor(),'')+
+sec('plans','What fits your budget?|কত টাকায় কী আয়োজন?','<p>'+t('These sample budgets cover the groom’s side, including guest catering and a small gold ring. Select a plan to replace the current estimate.','বরপক্ষের খরচের নমুনা দেখুন। প্রতিটি প্ল্যানে অতিথি আপ্যায়ন আর কনের জন্য ছোট সোনার আংটি ধরা হয়েছে। নতুন প্ল্যান বাছলে আগের হিসাব বদলে যাবে।')+'</p>'+faith()+'<div class="pricing">'+plans.map((n,i)=>card(base(i,s.f))).join('')+'</div>','soft')+
+'<section id="rituals" class="section white"><div class="wrap events"><div><h2 class="serif">'+t('Which moments will you keep?','কোন কোন অনুষ্ঠান রাখবেন?')+'</h2><p>'+t('Open an event for a photo, preparations and a sample budget. Add only costs outside your main ceremony.','ছবি, প্রস্তুতি ও খরচ দেখতে নামের ওপর চাপ দিন। একই অনুষ্ঠানের খরচ একবারই রাখুন।')+'</p><div id="festival"></div></div><div class="eventbox" id="eventList"></div></div></section>'+
+sec('travel','Two nights away, together|বিয়ের আসর দূরে কোথাও','<p>'+t('Seven ideas from ৳30,000 to ৳10 lakh. Two nights for two and one gathering. Travel to the area and guest accommodation are extra. Check all rates and permissions before booking.','৩০ হাজার থেকে ১০ লাখ টাকার সাতটি নমুনা। দুজনের দুই রাত থাকা ও এক বেলা আপ্যায়ন ধরা হয়েছে। গন্তব্যে পৌঁছানো ও অতিথিদের থাকার খরচ আলাদা। দর ও অনুমতি আগে যাচাই করুন।')+'</p><div class="soon">'+dest.map((x,i)=>card(base(0,s.f,i))).join('')+'</div>','soft')+
+sec('explore','Places to celebrate|কোথায় বসবে বিয়ের আসর?','<div class="soon">'+places.map((x,i)=>'<div class="soon-card"><h3>'+L(x)+'</h3><p>'+L(tips[i])+'</p></div>').join('')+'</div><p>'+t('Coming soon · Where to shop · Wedding planners · Provider bookings','শিগগিরই আসছে · কেনাকাটার ঠিকানা · বিয়ের আয়োজক · বুকিং')+'</p>')+
+'<footer class="footer"><div class="wrap">আমাদের বিয়ে · '+t('All costs are editable examples, not vendor offers.','সব দামই পরিকল্পনার নমুনা। বুকিংয়ের আগে সঠিক দর জেনে নিন।')+'</div></footer>'
+arrange();carousel();rows();events();route()
+all('.step').forEach((el,i)=>{const a=document.createElement('a');a.href='#'+['plans','rituals','planner','planner'][i];if(i===3)a.onclick=e=>{e.preventDefault();e.stopPropagation();part(3)};a.innerHTML=el.innerHTML;el.textContent='';el.appendChild(a)})
+$('#in-target').addEventListener('keydown',e=>{if(e.key==='Enter')e.target.blur()})
+$('#add').onsubmit=e=>{e.preventDefault();let [g,n,a]=e.target.elements;s.rows.push({group:+g.value,name:n.value,custom:true,on:true,a:val(a)});rows(+g.value);e.target.reset()}}
+$('#langBtn').onclick=()=>{bn=!bn;draw()}
+$('#hamb').onclick=()=>$('#hamb').setAttribute('aria-expanded',$('#nav').classList.toggle('open'))
+$('#nav').onclick=()=>{$('#nav').classList.remove('open');$('#hamb').setAttribute('aria-expanded','false')}
+try{let o=JSON.parse(localStorage.getItem('amader4'));if(o){s=o.s;bn=o.bn}
+dark=JSON.parse(localStorage.getItem('abdark')||String(dark));bn=JSON.parse(localStorage.getItem('ablang')||String(bn))}catch{}
+if(!s)s=base(0)
+$('#mode').onclick=()=>{dark=!dark;paint();try{localStorage.setItem('abdark',dark)}catch{}}
+$('#langBtn').onclick=()=>{let target=page;bn=!bn;draw();reveal(document.getElementById(target),true);try{localStorage.setItem('ablang',bn)}catch{}}
+document.addEventListener('click',e=>{
+let a=e.target.closest('a[href^="#"]');if(a){e.preventDefault();go(a.hash.slice(1))}
+let q=e.target.closest('summary')
+if(q&&q.closest('#eventList')&&!q.parentNode.open){
+for(const item of all('#eventList details[open]'))item.open=false
+requestAnimationFrame(()=>reveal(q.parentNode))}
+})
+window.onpopstate=()=>{page=paths.includes(location.hash.slice(1))?location.hash.slice(1):document.body.dataset.page||'home';route();reveal(document.getElementById(page))}
+draw()
+if(page!=='home')go(page,true)
+</script><style>.pic{background-image:url(celebrations.png);background-size:302% auto}.pricing,.soon{margin-top:24px;align-items:start}.price .row{font-size:12px;flex-wrap:wrap}.price{min-height:320px}.price details{border:0}.price p{flex:1}.bn .price{min-height:366px}.hero h1 em{display:inline-block}.price .btn{white-space:normal}</style><script>
+(()=>{
+let b=document.querySelector('#hamb'),menu=document.querySelector('#nav'),brand=document.querySelector('header .brand'),word=brand.querySelector('strong')
+function fit(){word.style.fontSize='';if(innerWidth<=1130){let size=parseFloat(getComputedStyle(word).fontSize);while(word.scrollWidth>brand.clientWidth+1&&size>21)word.style.fontSize=(--size)+'px'}}
+function sync(){let on=menu.classList.contains('open');b.textContent=on?'×':'☰';b.setAttribute('aria-label',document.documentElement.lang==='bn'?(on?'মেনু বন্ধ করুন':'মেনু খুলুন'):(on?'Close menu':'Open menu'))}
+function close(){menu.classList.remove('open');b.setAttribute('aria-expanded','false');sync()}
+b.addEventListener('click',sync);document.addEventListener('click',e=>{if(!b.contains(e.target))close();if(e.target.id==='langBtn')fit()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('open')){close();b.focus()}})
+window.addEventListener('resize',()=>{fit();if(innerWidth>1130)close()});fit();document.fonts.ready.then(fit);sync()
+})()</script></body></html>
